@@ -1,38 +1,38 @@
-from enum import Enum
+from enum import Enum, auto
 
 class ConstraintType(Enum):
 
     # Use to position two elements together at the same X position
-    SameLeft,
-    SameRight,
+    SameLeft = auto(),
+    SameRight = auto(),
 
     # Use to position two elements together with the same Center X position
-    SameCenterX,
+    SameCenterX = auto(),
 
     # Use to position an element's right edge to another element's left edge
-    ToLeftOf,
+    ToLeftOf = auto(),
 
     # Use to position an element's left edge to another element's right edge
-    ToRightOf,
+    ToRightOf = auto(),
 
     # Use to position two elements together at the same Y position
-    SameTop,
-    SameBottom,
+    SameTop = auto(),
+    SameBottom = auto(),
 
     # Use to position an element's bottom edge to another element's top edge
-    Above,
+    Above = auto(),
     # Use to position an element's top edge to another element's bottom edge
-    Below,
+    Below = auto(),
 
     # Use to position an element's left edge to a container's left edge
-    AtLeftOf,
+    AtLeftOf = auto(),
     # Use to position an element's right edge to a container's right edge
-    AtRightOf,
+    AtRightOf = auto(),
 
     # Use to position an element's top edge to a container's top edge
-    AtTopOf,
+    AtTopOf = auto(),
     # Use to position an element's bottom edge to a container's bottom edge
-    AtBottomOf,
+    AtBottomOf = auto(),
 
     # Use to position two elements together with the same Center Y position
-    SameCenterY
+    SameCenterY = auto()
